@@ -1,4 +1,4 @@
-## Welcome to the IT115-3185-A5-Group-1-GitHub-Web-Page wiki!
+## Welcome to the MERN stack and web app wiki!
 
 ### IT115 Section 3185 A5 Group 1 Members:
 
