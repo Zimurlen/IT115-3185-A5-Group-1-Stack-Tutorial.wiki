@@ -2,21 +2,20 @@
 
 ### IT115 Section 3185 A5 Group 1 Members:
 
-Project Lead: Z
+Project Lead: Joshua Z
 
 Stack Tutorial Group:
-* Jasmin Evans (Stack Team Lead) 
+* Lewis Sibila (Stack Team Lead)
 * Nha Hoang
 * Sharon Alexander
+* Purva Dalvi
+* Ahmed Hamad
 
 Web App Tutorial Group: 
-* Gabe DeGuzman (Web App Team Lead)
-*  Lewis Sibila
+*  Gabe DeGuzman (Web App Team Lead)
 *  Omurbek Mamasaliev
-*  Yinghen He
+*  Hank Yinghen He
 *  Tin Pham
 *  Patrick Jensen
 
-Other: 
-* Purva Dalvi
-*  Hamad Ahmed
+
