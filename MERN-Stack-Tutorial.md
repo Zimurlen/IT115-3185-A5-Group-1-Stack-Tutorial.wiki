@@ -12,5 +12,3 @@ Node JS: A JavaScript runtime environment built on Chrome’s V8 JS engine.
 Database Tier
 Mongo DB : A document-based, open-source NoSQL database that provides scalability and flexibility.
 There is another stack very similar to MERN called MEAN, which is almost the same but uses Angular instead of React. 
-
-`sudo apt update && sudo apt upgrade -y && sudo apt autoremove -y && wget -qO - https://www.mongodb.org/static/pgp/server-4.2.asc | sudo apt-key add - && echo "deb [ arch=amd64,arm64 ] https://repo.mongodb.org/apt/ubuntu bionic/mongodb-org/4.2 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-4.2.list && sudo apt update && sudo apt install mongodb-org -y && sudo curl -sL https://deb.nodesource.com/setup_12.x | sudo -E bash - && sudo apt install nodejs -y`
